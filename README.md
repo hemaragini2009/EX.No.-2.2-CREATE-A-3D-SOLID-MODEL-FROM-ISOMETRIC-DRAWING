@@ -10,96 +10,93 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 2. Windows 10
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+## PROCEDURE
 
-## STEP-2:  Select the Sketch Plane
- Select the TOP (XY) Plane
+STEP 1: Create a New Design and Sketch the Base Profile
+<img width="1920" height="1200" alt="Screenshot (41)" src="https://github.com/user-attachments/assets/ec8e8e11-fcaa-47a7-b32b-628cdc20f000" />
 
-## STEP-3: Create a Sketch 
-1.  Select Sketch > Rectangle > Center Rectangle.
-2.  Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.  Click once to begin placing the rectangle.
-4.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
-5.  Select Sketch > Arc > Center point arc.
-6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
-7.  Type the Tab button and enter the values R 18mm
-8.  Select Sketch > circle > Center point circle.
-9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
-10. Type the Tab button and enter the values dia 16mm
-11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
 
-## STEP-4: Extrude Sketch in XY Plane
-1.	Select Extrude.
-2.	Select the sketch.
-3.	Click again to place the value.
-4.	Type in the value of 8mm. 
-5.	Press ENTER to accept the value.
+Open Autodesk Fusion 360 and create a new design.
+Select the Create Sketch option from the toolbar.
+Choose the XY Plane as the sketch plane.
+Select the Center Rectangle tool and draw the rectangular portion of the base.
+Use the Circle and Arc tools to form the semicircular ends of the base.
+Create the rounded base profile using the specified radius of R18 mm at both ends.
+Complete the base profile according to the given overall dimensions.
+Click on Finish Sketch.
+<img width="264" height="146" alt="WhatsApp Image 2026-11-09 at 20 11 05" src="https://github.com/user-attachments/assets/0619dc8b-8db4-4d76-8b55-333f68d6f125" />
 
-## STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
+STEP 2: Extrude the Base and Create Holes
+Select the completed base profile.
+Click on the Extrude option (E).
+<img width="231" height="697" alt="WhatsApp Image 2026-11-09 at 20 11 07" src="https://github.com/user-attachments/assets/924ff112-fabd-4fe1-8ec8-0cadac9751e9" />
 
-## STEP-6: Select the Sketch Plane
-	Select the TOP SURFACE of the 3D block 
-  
-## STEP-7: Create a RECTANGLE 
-1.	Select Sketch > RECTANGLE  > CENTER RECTANGLE.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the RECTANGLE.
-4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
-5.	Click again to place the RECTANGLE.
-6.	Click Finish Sketch after completing.
+Enter the base thickness as 8 mm.
+Select OK to create the 3D base solid.
+Select the top face of the base and create a new sketch.
+Draw two circles at the respective end positions.
+Specify the hole diameter as Ø16 mm.
+Finish the sketch.
+<img width="264" height="146" alt="WhatsApp Image 2026-11-09 at 20 11 05" src="https://github.com/user-attachments/assets/94783113-4b2b-4601-a5ab-4ca0d4dda100" />
 
-## STEP-8:  Extrude RECTANGLE 
-1.	Select Extrude.
-2.	Select the Rectangle sketch.
-3.	Click again to place the value.
-4.	Type in the value of 32mm. 
-5.	Press ENTER to accept the value.
+Select both circular profiles and use the Extrude command with the Cut operation to create the holes through the base.
+STEP 3: Create the Vertical Support Plate
+Select the appropriate top face of the base and create a new sketch.
+Select the Rectangle tool and draw the vertical support profile.
+Specify the required height of 32 mm and thickness of 10 mm according to the given drawing.
+Position the support plate at the central portion of the base.
+Click on Finish Sketch.
+<img width="264" height="146" alt="WhatsApp Image 2026-11-09 at 20 11 05" src="https://github.com/user-attachments/assets/9dba11f4-c6e1-4867-a61c-d450574cb15a" />
 
-## STEP-9: Create a TRIANGLE 
-1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the TRIANGLE.
-4.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
-5.	Click again to place the TRIANGLE.
-6.	Click Finish Sketch after completing.
+Select the sketched profile and use the Extrude command.
 
-## STEP-10:  Extrude TRIANGLE
-1.	Select Extrude.
-2.	Select the TRIANGLE sketch.
-3.	Click again to place the value.
-4.	Type in the value of 6mm in both direction option. 
-5.	Press ENTER to accept the value.
+Enter the required width of the support plate and click OK to form the vertical support.
+STEP 4: Create the Upper Horizontal Arm
+Select the suitable side face of the vertical support and create a new sketch.
+Draw a rectangular profile extending horizontally from the vertical support.
+Specify the arm length as 40 mm and thickness as 10 mm.
+Position the arm according to the given isometric drawing.
+Finish the sketch.
+<img width="264" height="146" alt="WhatsApp Image 2026-11-09 at 20 11 05" src="https://github.com/user-attachments/assets/f2a96969-0fdd-4b08-b7fd-e1b69660789d" />
 
-## STEP-11: Create a PENTAGON 
-1.	Select Sketch > polygon > circumscribed polygon.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the polygon.
-4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
-5.	Click again to place the polygon.
-6.	Click Finish Sketch after completing.
+Select the rectangular profile and use the Extrude command to create the upper horizontal arm.
 
-## STEP-12: Extrude PENTAGON
-1.	Select Extrude.
-2.	Select the PENTAGON sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm. 
-5.	Press ENTER to accept the value.
+Click OK to complete the feature.
+STEP 5: Create the Upper Circular Boss
+Select the top face of the horizontal arm and create a new sketch.
+Select the Circle tool (C).
+Draw two concentric circles at the end of the horizontal arm.
+Specify the outer circle diameter as Ø30 mm.
+Specify the inner circle diameter as Ø20 mm.
+Click on Finish Sketch.
+<img width="264" height="146" alt="WhatsApp Image 2026-11-09 at 20 11 05" src="https://github.com/user-attachments/assets/f2a96969-0fdd-4b08-b7fd-e1b69660789d" />
 
-## STEP-13: Create a CIRCLE 
-1.	Select Sketch > CIRCLE > CENTER CIRCLE.
-2.	Now hover over the origin (Pentagan end side) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the CIRCLE.
-4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
-5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
+Select the ring-shaped profile and use the Extrude command.
+<img width="231" height="697" alt="WhatsApp Image 2026-11-09 at 20 11 07" src="https://github.com/user-attachments/assets/924ff112-fabd-4fe1-8ec8-0cadac9751e9" />
 
-## STEP-14:  Extrude CIRCLE 
-1.	Select Extrude.
-2.	Select the pentogan sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm on both side. 
-5.	Press ENTER to accept the value.
+Enter the boss height as 10 mm and click OK.
+The upper circular boss with a central hole is now created.
+STEP 6: Create the Inclined Supporting Rib
+Select the suitable side plane of the component and create a new sketch.
+Select the Line tool and draw a triangular profile connecting the upper horizontal arm and the lower base.
+Position the inclined profile according to the given isometric drawing.
+Specify the rib thickness as 12 mm.
+Click on Finish Sketch.
+<img width="264" height="146" alt="WhatsApp Image 2026-11-09 at 20 11 05" src="https://github.com/user-attachments/assets/440720a6-9690-47a1-905f-63924141fa50" />
+
+Select the triangular profile and use the Extrude command.
+Enter the required thickness and select the appropriate operation.
+Click OK to create the inclined supporting rib.
+STEP 7: Finalize the 3D Solid Model
+Inspect the complete model to ensure that all features are properly joined.
+Check the base holes, upper circular boss, vertical support and inclined rib.
+Make the drawing for the model
+
+Compare the completed model with the given isometric drawing.
+
+Apply the required appearance or material if necessary.
+Save the completed design using the appropriate file name.
+
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
