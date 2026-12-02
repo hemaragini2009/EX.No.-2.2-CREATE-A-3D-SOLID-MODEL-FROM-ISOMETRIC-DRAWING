@@ -91,8 +91,10 @@ STEP 7: Finalize the 3D Solid Model
 Inspect the complete model to ensure that all features are properly joined.
 Check the base holes, upper circular boss, vertical support and inclined rib.
 Make the drawing for the model
+<img width="343" height="397" alt="WhatsApp Image 2026-11-09 at 20 11 05 (1)" src="https://github.com/user-attachments/assets/f04f1fa9-8809-4bfe-a881-9483828f1616" />
 
 Compare the completed model with the given isometric drawing.
+<img width="507" height="538" alt="WhatsApp Image 2026-11-09 at 20 11 06" src="https://github.com/user-attachments/assets/ba19a63c-849d-4ff5-bba9-399cf64d7abc" />
 
 Apply the required appearance or material if necessary.
 Save the completed design using the appropriate file name.
@@ -101,7 +103,10 @@ Save the completed design using the appropriate file name.
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
-Output:
+## Output:
+<img width="447" height="417" alt="image" src="https://github.com/user-attachments/assets/8692e0b1-b7bd-4003-9e59-da30474f067e" />
+<img width="1920" height="1200" alt="Screenshot (46)" src="https://github.com/user-attachments/assets/9716a47a-ea1d-469a-90bd-650f263df3ed" />
+
 
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
